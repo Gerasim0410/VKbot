@@ -445,7 +445,7 @@ def normalize_command(text: str) -> str:
 
 def cmd_start(peer_id, user_id):
     clear_session(user_id)
-    send_message(peer_id, "Выберите направление или удалите запись.", main_keyboard())
+    send_message(peer_id, "Выберите запись или удалите ее.", main_keyboard())
 
 
 def cmd_admin(peer_id, user_id):
