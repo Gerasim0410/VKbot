@@ -263,8 +263,6 @@ def main_keyboard() -> str:
     return keyboard_json(
         [
             [text_button("Запись на ГТО-М", "primary")],
-            [text_button("Запись на Нейро-Оптиму", "primary")],
-            [text_button("Запись на VR", "primary")],
             [text_button("Удалить запись", "negative")],
             [text_button("Админка", "secondary")],
         ],
